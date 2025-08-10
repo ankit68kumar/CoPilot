@@ -1,0 +1,8 @@
+{
+  "name": "Interview Co-pilot",
+  "description": "An AI-powered partner to help you practice for job interviews. Select a persona, ask a question with your voice, and get an expert answer.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
